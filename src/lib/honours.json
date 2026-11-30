@@ -328,10 +328,10 @@
     {
       "season": "2026/2027",
       "coach": "Hans-Dieter Flick",
-      "win": 12,
+      "win": 13,
       "draw": 0,
       "loss": 1,
-      "pointsPerGame": 2.77
+      "pointsPerGame": 2.79
     }
   ],
   "laligaTables": {
@@ -384,19 +384,19 @@
       "Atlético Madrid",
       "Real Madrid",
       "Real Betis",
+      "Sevilla",
       "Real Sociedad",
       "Racing Santander",
       "Athletic Club",
       "Deportivo Alavés",
-      "Sevilla",
       "Villarreal",
+      "Osasuna",
       "Espanyol",
       "Deportivo A Coruña",
       "Rayo Vallecano",
-      "Osasuna",
       "Celta Vigo",
-      "Levante",
       "Valencia",
+      "Levante",
       "Getafe",
       "Elche",
       "Málaga"

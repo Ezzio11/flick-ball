@@ -11632,5 +11632,103 @@
             }
         ],
         "formation": "4-2-3-1"
+    },
+    {
+        "id": 5868143,
+        "date": "2026-11-29T15:15:00.000Z",
+        "opponent": "Deportivo A Coruña",
+        "score": "1 - 5",
+        "isHome": false,
+        "competition": "LaLiga",
+        "round": "14",
+        "season": "26/27",
+        "stats": {
+            "available": true,
+            "possession": 74,
+            "xG": "2.95",
+            "totalShots": 23,
+            "shotsOnTarget": 12,
+            "bigChances": 7,
+            "bigChancesMissed": 3,
+            "corners": 8,
+            "fouls": 8,
+            "accuratePasses": {
+                "value": 711,
+                "percentage": 93
+            },
+            "oppositionHalfPasses": 409,
+            "ownHalfPasses": 302,
+            "touchesInOppBox": 48,
+            "accurateLongBalls": {
+                "value": 18,
+                "percentage": 75
+            },
+            "accurateCrosses": {
+                "value": 7,
+                "percentage": 50
+            },
+            "tackles": 20,
+            "interceptions": 7,
+            "blocks": 0,
+            "clearances": 21,
+            "keeperSaves": 4,
+            "shotsOffTarget": 7,
+            "blockedShots": 4,
+            "duelsWon": 49,
+            "groundDuelsWon": {
+                "value": 43,
+                "percentage": 59
+            },
+            "aerialDuelsWon": {
+                "value": 6,
+                "percentage": 50
+            },
+            "successfulDribbles": {
+                "value": 10,
+                "percentage": 63
+            },
+            "xGOpenPlay": "2.26",
+            "xGSetPlay": "0.70",
+            "xGOT": "4.44"
+        },
+        "scorers": [
+            {
+                "player": "Lamine Yamal",
+                "team": "barca",
+                "minute": 2,
+                "assist": "Pedri"
+            },
+            {
+                "player": "Pierre-Emerick Aubameyang",
+                "team": "opponent",
+                "minute": 9,
+                "assist": null
+            },
+            {
+                "player": "Dani Olmo",
+                "team": "barca",
+                "minute": 20,
+                "assist": "Anthony Gordon"
+            },
+            {
+                "player": "Raphinha",
+                "team": "barca",
+                "minute": 50,
+                "assist": "Lamine Yamal"
+            },
+            {
+                "player": "Raphinha",
+                "team": "barca",
+                "minute": 83,
+                "assist": null
+            },
+            {
+                "player": "Raphinha",
+                "team": "barca",
+                "minute": 90,
+                "assist": "Lamine Yamal"
+            }
+        ],
+        "formation": "4-2-3-1"
     }
 ]
